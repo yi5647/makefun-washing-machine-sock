@@ -6,6 +6,8 @@ excuse is petty and specific: wet towels, loose coins, a bra
 hook, and the kept sock framed as a souvenir.
 Revised: "keep a souvenir" lands harder than "lose one sock"
 because it admits the theft and blames the owner.
+Checked after running it: 128 characters, inside the 160 cap,
+first person throughout, no quotation marks around the line.
 """
 import os
 
